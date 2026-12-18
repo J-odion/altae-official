@@ -1,0 +1,51 @@
+/* ==========================================================================
+   ALTAÉ — Haute Couture Design Tokens
+   Quiet Monumentality · Enugu / Worldwide
+   ========================================================================== */
+
+:root {
+  /* Core Palette — Distilled from Altaé Visual Language */
+  --obsidian: #0e0b09;
+  --espresso: #15110e;
+  --alabaster: #f6f1e7;
+  --alabaster-soft: #ede6d8;
+
+  --bronze: #9c815f;
+  --bronze-hairline-dark: rgba(156, 129, 95, 0.22);
+  --bronze-hairline-light: rgba(138, 115, 86, 0.26);
+
+  --oxblood: #7f271b;
+  --oxblood-luminous: #9e3526;
+
+  /* Ink Hierarchy */
+  --ink-dark: #16120f;
+  --ink-dark-muted: rgba(22, 18, 15, 0.62);
+  --ink-dark-whisper: rgba(22, 18, 15, 0.42);
+
+  --ink-light: #f5efe3;
+  --ink-light-muted: rgba(245, 239, 227, 0.66);
+  --ink-light-whisper: rgba(245, 239, 227, 0.42);
+
+  /* Typography — Extreme Editorial Contrast */
+  --font-serif: "Cormorant Garamond", "Didot", "Bodoni MT", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+
+  /* Fluid Editorial Scale */
+  --text-micro: 0.65rem;
+  --text-xs: 0.72rem;
+  --text-sm: clamp(0.84rem, 0.8rem + 0.16vw, 0.92rem);
+  --text-base: clamp(0.95rem, 0.91rem + 0.18vw, 1.04rem);
+  --text-lead: clamp(1.2rem, 1.05rem + 0.65vw, 1.65rem);
+  --text-display-sm: clamp(2.1rem, 1.65rem + 2vw, 3.35rem);
+  --text-display-md: clamp(2.75rem, 2rem + 3.1vw, 4.75rem);
+  --text-display-lg: clamp(3.1rem, 2.1rem + 4.4vw, 6.2rem);
+
+  /* Museum Spacing */
+  --max-w: 1380px;
+  --gutter: clamp(1.5rem, 5vw, 5.5rem);
+  --space-section: clamp(6.5rem, 13vw, 13.5rem);
+
+  /* Weighted Silk Easings */
+  --ease-silk: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-veil: cubic-bezier(0.77, 0, 0.175, 1);
+}

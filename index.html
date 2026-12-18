@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>altaé — Global Bespoke Couture House</title>
+    <meta
+      name="description"
+      content="Altaé is a global bespoke fashion house for women. Bridal couture, ceremonial attire, and made-to-measure occasionwear — serving private clients worldwide."
+    />
+    <meta name="theme-color" content="#0e0b09" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <!-- Opening Silk Veil -->
+    <div class="veil" id="veil" aria-hidden="true">
+      <div class="veil__mark">
+        <span class="veil__word">altaé</span>
+        <span class="veil__sub">OFFICIAL</span>
+      </div>
+    </div>
+
+    <!-- Whisper-Quiet Symmetrical Header -->
+    <header class="header" id="header">
+      <nav class="header__nav" aria-label="Primary Left">
+        <a href="#house" class="header__link" data-nav="house">The House</a>
+        <a href="#collections" class="header__link" data-nav="collections">Collections</a>
+        <a href="#gallery" class="header__link" data-nav="gallery">Gallery</a>
+      </nav>
+
+      <a href="#film" class="header__brand" aria-label="Altaé Official Home">
+        <span class="header__brand-word">altaé</span>
+        <span class="header__brand-sub">OFFICIAL</span>
+      </a>
+
+      <nav class="header__nav header__nav--right" aria-label="Primary Right">
+        <a href="#atelier" class="header__link" data-nav="atelier">Atelier</a>
+        <a href="#salon" class="header__link" data-nav="salon">Private Enquiry</a>
+        <a
+          href="https://www.instagram.com/altae_official/?hl=en"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="header__link"
+          aria-label="Altaé Official on Instagram"
+        >
+          Instagram
+        </a>
+      </nav>
+
+      <button
+        type="button"
+        class="header__mobile-btn"
+        id="menuBtn"
+        aria-expanded="false"
+        aria-controls="drawer"
+      >
+        Menu
+      </button>
+    </header>
+
+    <!-- Quiet Mobile Menu -->
+    <div class="drawer" id="drawer" aria-hidden="true">
+      <a href="#film" class="drawer__link">The Film</a>
+      <a href="#house" class="drawer__link">The House</a>
+      <a href="#collections" class="drawer__link">Collections</a>
+      <a href="#gallery" class="drawer__link">Gallery</a>
+      <a href="#atelier" class="drawer__link">Atelier</a>
+      <a href="#salon" class="drawer__link">Private Enquiry</a>
+      <a
+        href="https://www.instagram.com/altae_official/?hl=en"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="drawer__link"
+      >
+        Instagram
+      </a>
+    </div>
+
+    <main>
+      <!-- ================================================================
+           ACT I — PURE CINEMA OPENING (Hero Section)
+           ================================================================ -->
+      <section class="hero surface-dark" id="film" data-surface="dark" data-section="film">
+        <div class="hero__atmosphere" aria-hidden="true">
+          <video
+            id="ambientFilm"
+            src="./IMG_9078.MP4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+          ></video>
+        </div>
+        <div class="hero__scrim" aria-hidden="true"></div>
+
+        <div
+          class="hero__film-wrap"
+          id="filmTrigger"
+          role="button"
+          tabindex="0"
+          aria-label="Watch Altaé campaign film in fullscreen"
+        >
+          <video
+            id="heroFilm"
+            class="hero__film"
+            src="./IMG_9078.MP4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+          ></video>
+          <div class="hero__film-fade" aria-hidden="true"></div>
+          <div class="hero__thread" aria-hidden="true">
+            <div class="hero__thread-fill" id="filmThread"></div>
+          </div>
+        </div>
+
+        <div class="hero__caption">
+          <p class="kicker">Haute Couture &middot; Bespoke for Women</p>
+          <h1 class="hero__title">
+            A house for<br />
+            <em>meaningful</em> dress.
+          </h1>
+        </div>
+
+        <div class="hero__controls">
+          <button type="button" class="hero__ctrl" id="soundBtn" aria-pressed="false">
+            Sound Off
+          </button>
+          <button type="button" class="hero__ctrl" id="cinemaBtn">
+            Cinema View
+          </button>
+          <a href="#house" class="hero__ctrl">Enter &darr;</a>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           ACT II — THE SILENT MANIFESTO (Rises Over Hero Like Silk)
+           ================================================================ -->
+      <section class="manifesto surface-ivory" id="house" data-surface="ivory" data-section="house">
+        <div class="wrap manifesto__inner">
+          <p class="kicker" data-fade>The House of Altaé</p>
+          <h2 class="display manifesto__statement" data-fade data-fade-delay="1">
+            Crafted for the world.<br />
+            <em>Rooted in meaning.</em>
+          </h2>
+          <div class="manifesto__rule" aria-hidden="true" data-fade data-fade-delay="1"></div>
+          <p class="manifesto__lead" data-fade data-fade-delay="2">
+            We do not dress for the ordinary. Every silhouette is conceived around
+            a singular woman—sculpted in fit, arresting in detail, and composed
+            to command every room she enters.
+          </p>
+          <p class="manifesto__origin" data-fade data-fade-delay="2">
+            Bridal Couture &middot; Ceremonial Heritage &middot; Private Commissions
+          </p>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           ACT III — UNIFIED 60FPS COUTURE CINEMA STAGE
+           One pinned viewport: Dress I expands in focus -> condenses directly
+           into the border of Dress II -> Dress II expands -> condenses into
+           the border of Dress III. Pure GPU layers, zero handoff jump.
+           ================================================================ -->
+      <section
+        id="collections"
+        class="cinema-runway"
+        data-surface="dark"
+        data-section="collections"
+      >
+        <div class="cinema-stage-pinned" id="cinemaStage">
+          <!-- Smooth GPU-Composited Surface Tone Layers -->
+          <div class="stage-bg stage-bg--dark" aria-hidden="true"></div>
+          <div class="stage-bg stage-bg--ivory" id="stageIvoryBg" aria-hidden="true"></div>
+
+          <!-- SLIDE I: Bridal Couture (Text Left · Full Dress Right) -->
+          <div class="stage-slide is-interactive" id="slide0" data-slide="0">
+            <div class="stage-slide__grid">
+              <div class="stage-slide__copy">
+                <p class="kicker">I &middot; The Bridal Edit</p>
+                <h2 class="display stage-slide__title">
+                  An entrance,<br />
+                  <em>composed.</em>
+                </h2>
+                <div class="stage-slide__hairline" aria-hidden="true"></div>
+                <p class="prose">
+                  Lace sculpted to the form, silk organza suspended in motion.
+                  From the first line drawn to the final veil pinned, every bridal
+                  piece is resolved as quiet theatre.
+                </p>
+                <div class="stage-slide__footer">
+                  <p class="stage-slide__meta">Look I &middot; Ivory Lace &amp; Sculpted Organza</p>
+                  <a href="#salon" class="whisper-link">
+                    Request a Bridal Appointment <span aria-hidden="true">&rarr;</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="stage-slide__media">
+                <div
+                  class="stage-slide__plate"
+                  id="plate0"
+                  role="button"
+                  tabindex="0"
+                  data-inspect="./assets/brand/dress-bridal.jpg"
+                  data-caption="I · THE BRIDAL EDIT — SCULPTURAL LACE & ORGANZA COUTURE"
+                  aria-label="Inspect Bridal Couture Look"
+                >
+                  <img
+                    src="./assets/brand/dress-bridal.jpg"
+                    alt="Altaé bridal couture gown in sculptural white lace with dramatic billowing silk organza sleeves"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE II: Craft & Embellishment (Full Dress Left · Text Right, Ivory) -->
+          <div class="stage-slide stage-slide--ivory surface-ivory" id="slide1" data-slide="1">
+            <div class="stage-slide__grid">
+              <div class="stage-slide__media">
+                <div
+                  class="stage-slide__plate"
+                  id="plate1"
+                  role="button"
+                  tabindex="0"
+                  data-inspect="./assets/brand/dress-cowrie.jpg"
+                  data-caption="II · CRAFT & EMBELLISHMENT — HAND-LAID COWRIE COUTURE"
+                  aria-label="Inspect Cowrie Couture Look"
+                >
+                  <img
+                    src="./assets/brand/dress-cowrie.jpg"
+                    alt="Altaé bespoke strapless ivory gown intricately hand-embroidered with cowrie shells"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+
+              <div class="stage-slide__copy">
+                <p class="kicker">II &middot; Métiers &amp; Detail</p>
+                <h2 class="display stage-slide__title">
+                  Mastery rewards<br />
+                  <em>the closest gaze.</em>
+                </h2>
+                <div class="stage-slide__hairline" aria-hidden="true"></div>
+                <p class="prose">
+                  Hundreds of hand-laid cowries, fine seed beads, and couture
+                  interior seams—applied in deliberate cadence so the garment
+                  carries weight, light, and permanence.
+                </p>
+                <div class="stage-slide__footer">
+                  <p class="stage-slide__meta">Look II &middot; Hand-Laid Cowrie Silhouette</p>
+                  <a href="#salon" class="whisper-link">
+                    Enquire on This Silhouette <span aria-hidden="true">&rarr;</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SLIDE III: Igbo Ceremony (Text Left · Full Dress Right, Dark) -->
+          <div class="stage-slide" id="slide2" data-slide="2">
+            <div class="stage-slide__grid">
+              <div class="stage-slide__copy">
+                <p class="kicker">III &middot; Ceremonial Heritage</p>
+                <h2 class="display stage-slide__title">
+                  Tradition,<br />
+                  <em>elevated.</em>
+                </h2>
+                <div class="stage-slide__hairline" aria-hidden="true"></div>
+                <p class="prose">
+                  Igbo ceremonial dress reimagined through modern couture
+                  architecture—where ancestral prestige, hand-beaded gold, and
+                  contemporary proportion meet without compromise.
+                </p>
+                <div class="stage-slide__footer">
+                  <p class="stage-slide__meta">Look III &middot; Obsidian Velvet &amp; Antique Gold</p>
+                  <a href="#salon" class="whisper-link">
+                    Commission Ceremonial Couture <span aria-hidden="true">&rarr;</span>
+                  </a>
+                </div>
+              </div>
+
+              <div class="stage-slide__media">
+                <div
+                  class="stage-slide__plate"
+                  id="plate2"
+                  role="button"
+                  tabindex="0"
+                  data-inspect="./assets/brand/dress-igbo.jpg"
+                  data-caption="III · IGBO CEREMONY — OBSIDIAN & GOLD HAND-BEADED COUTURE"
+                  aria-label="Inspect Igbo Ceremony Couture Look"
+                >
+                  <img
+                    src="./assets/brand/dress-igbo.jpg"
+                    alt="Altaé Igbo ceremonial couture gown in black and antique gold hand-beaded embroidery"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MORPH LAYER 1: Bridal Dress expands full-focus -> dissolves into pure bronze hairline beside Cowrie Dress -->
+          <div class="morph-layer" id="morph0" aria-hidden="true">
+            <img class="morph-layer__img" src="./assets/brand/dress-bridal.jpg" alt="" />
+            <div class="morph-layer__blend"></div>
+            <div class="morph-layer__scrim"></div>
+            <div class="morph-layer__rim"></div>
+            <div class="morph-layer__title">
+              <span class="morph-layer__kicker">Chapter II &middot; Métiers &amp; Detail</span>
+              <p class="morph-layer__heading">Mastery rewards the closest gaze.</p>
+            </div>
+          </div>
+
+          <!-- MORPH LAYER 2: Cowrie Dress expands full-focus -> dissolves into pure bronze hairline beside Igbo Dress -->
+          <div class="morph-layer" id="morph1" aria-hidden="true">
+            <img class="morph-layer__img" src="./assets/brand/dress-cowrie.jpg" alt="" />
+            <div class="morph-layer__blend"></div>
+            <div class="morph-layer__scrim"></div>
+            <div class="morph-layer__rim"></div>
+            <div class="morph-layer__title">
+              <span class="morph-layer__kicker">Chapter III &middot; Ceremonial Heritage</span>
+              <p class="morph-layer__heading">Tradition, elevated.</p>
+            </div>
+          </div>
+
+          <!-- Whisper-quiet Chapter Progress Hairline -->
+          <div class="stage-progress" aria-hidden="true">
+            <span class="stage-progress__num" id="stageChapterLabel">I &middot; THE BRIDAL EDIT</span>
+            <div class="stage-progress__track">
+              <div class="stage-progress__bar" id="stageProgressBar"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           ACT IV — THE COUTURE GALLERY (Films & Full-Dress Portraits)
+           ================================================================ -->
+      <section class="gallery surface-dark" id="gallery" data-surface="dark" data-section="gallery">
+        <div class="wrap">
+          <!-- Crowning architectural bronze hairline -->
+          <div class="gallery__continuity-ribbon" aria-hidden="true"></div>
+          <div class="gallery__top">
+            <div data-fade>
+              <p class="kicker">The Archive</p>
+              <h2 class="display gallery__title">
+                Silhouettes in <em>motion &amp; stillness.</em>
+              </h2>
+            </div>
+
+            <div class="gallery__filters" role="tablist" aria-label="Filter gallery by category" data-fade>
+              <button type="button" class="gallery__filter is-active" data-filter="all">All</button>
+              <button type="button" class="gallery__filter" data-filter="film">Film</button>
+              <button type="button" class="gallery__filter" data-filter="bridal">Bridal</button>
+              <button type="button" class="gallery__filter" data-filter="ceremony">Ceremony</button>
+            </div>
+          </div>
+
+          <div class="gallery__grid">
+            <!-- Gallery Item 1: Campaign Film -->
+            <article
+              class="gallery-item"
+              data-category="film"
+              data-video-open
+              data-fade
+            >
+              <div class="gallery-item__media">
+                <video
+                  class="gallery-preview-video"
+                  src="./IMG_9078.MP4"
+                  muted
+                  loop
+                  playsinline
+                  preload="metadata"
+                ></video>
+                <div class="gallery-item__scrim" aria-hidden="true"></div>
+                <span class="gallery-item__action">Play Film &rarr;</span>
+              </div>
+              <div class="gallery-item__info">
+                <h3 class="gallery-item__name">The Campaign Film</h3>
+                <span class="gallery-item__cat">Motion</span>
+              </div>
+            </article>
+
+            <!-- Gallery Item 2: Bridal Couture -->
+            <article
+              class="gallery-item"
+              data-category="bridal"
+              data-inspect="./assets/brand/dress-bridal.jpg"
+              data-caption="THE BRIDAL EDIT — IVORY LACE & SCULPTED ORGANZA"
+              data-fade
+              data-fade-delay="1"
+            >
+              <div class="gallery-item__media">
+                <img
+                  src="./assets/brand/dress-bridal.jpg"
+                  alt="Altaé sculpted ivory bridal lace gown with billowing organza sleeves"
+                  loading="lazy"
+                />
+                <div class="gallery-item__scrim" aria-hidden="true"></div>
+                <span class="gallery-item__action">View Look &rarr;</span>
+              </div>
+              <div class="gallery-item__info">
+                <h3 class="gallery-item__name">Lace &amp; Organza</h3>
+                <span class="gallery-item__cat">Bridal</span>
+              </div>
+            </article>
+
+            <!-- Gallery Item 3: Cowrie Couture -->
+            <article
+              class="gallery-item"
+              data-category="ceremony"
+              data-inspect="./assets/brand/dress-cowrie.jpg"
+              data-caption="MÉTIERS & DETAIL — THE COWRIE COLUMN"
+              data-fade
+              data-fade-delay="1"
+            >
+              <div class="gallery-item__media">
+                <img
+                  src="./assets/brand/dress-cowrie.jpg"
+                  alt="Altaé hand-encrusted cowrie shell strapless couture gown"
+                  loading="lazy"
+                />
+                <div class="gallery-item__scrim" aria-hidden="true"></div>
+                <span class="gallery-item__action">View Look &rarr;</span>
+              </div>
+              <div class="gallery-item__info">
+                <h3 class="gallery-item__name">The Cowrie Column</h3>
+                <span class="gallery-item__cat">Ceremony</span>
+              </div>
+            </article>
+
+            <!-- Gallery Item 4: Igbo Ceremonial Couture -->
+            <article
+              class="gallery-item"
+              data-category="ceremony"
+              data-inspect="./assets/brand/dress-igbo.jpg"
+              data-caption="CEREMONIAL HERITAGE — OBSIDIAN VELVET & ANTIQUE GOLD"
+              data-fade
+              data-fade-delay="2"
+            >
+              <div class="gallery-item__media">
+                <img
+                  src="./assets/brand/dress-igbo.jpg"
+                  alt="Altaé obsidian and gold hand-beaded Igbo ceremonial gown"
+                  loading="lazy"
+                />
+                <div class="gallery-item__scrim" aria-hidden="true"></div>
+                <span class="gallery-item__action">View Look &rarr;</span>
+              </div>
+              <div class="gallery-item__info">
+                <h3 class="gallery-item__name">Obsidian &amp; Gold</h3>
+                <span class="gallery-item__cat">Ceremony</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="gallery__ig-bar" data-fade>
+            <p class="gallery__ig-note">
+              New commissions, atelier studies, and couture films—documented on Instagram.
+            </p>
+            <a
+              href="https://www.instagram.com/altae_official/?hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="whisper-link"
+            >
+              Follow @altae_official <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           ACT V — THE ATELIER PROCESS (Global Bespoke Journey)
+           ================================================================ -->
+      <section class="atelier surface-dark" id="atelier" data-surface="dark" data-section="atelier">
+        <div class="wrap">
+          <div class="atelier__header">
+            <div data-fade>
+              <p class="kicker">Savoir-Faire</p>
+              <h2 class="display atelier__title">
+                Excellence is<br />
+                <em>in the making.</em>
+              </h2>
+            </div>
+            <p class="prose" data-fade data-fade-delay="1">
+              Every Altaé piece is commissioned individually and constructed from
+              first pattern to final press—through private salon consultations or
+              discreet virtual appointments worldwide.
+            </p>
+          </div>
+
+          <div class="atelier__list">
+            <div class="atelier__row" data-fade>
+              <span class="atelier__num">I</span>
+              <h3 class="atelier__step">The Conversation</h3>
+              <p class="atelier__desc">
+                We begin with the woman, the weight of the occasion, and the mood
+                she intends to hold—establishing silhouette, proportion, and cultural nuance.
+              </p>
+            </div>
+            <div class="atelier__row" data-fade>
+              <span class="atelier__num">II</span>
+              <h3 class="atelier__step">Textile &amp; Embellishment</h3>
+              <p class="atelier__desc">
+                Sourcing French lace, silk velvet, liquid satin, and custom
+                hand-beadwork chosen for how they catch light and move with the body.
+              </p>
+            </div>
+            <div class="atelier__row" data-fade>
+              <span class="atelier__num">III</span>
+              <h3 class="atelier__step">The Sculpted Fitting</h3>
+              <p class="atelier__desc">
+                Never a formality. Each fitting refines balance, posture, and ease
+                until the garment feels like second skin.
+              </p>
+            </div>
+            <div class="atelier__row" data-fade>
+              <span class="atelier__num">IV</span>
+              <h3 class="atelier__step">Private Presentation</h3>
+              <p class="atelier__desc">
+                Finished entirely by hand, preserved in bespoke garment dressing,
+                and delivered discreetly anywhere in the world.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           ACT VI — THE SALON INVITATION (Sunlit Alabaster Finale)
+           ================================================================ -->
+      <section class="salon surface-ivory" id="salon" data-surface="ivory" data-section="salon">
+        <div class="wrap salon__card">
+          <p class="kicker" data-fade>Private Commissions &middot; Worldwide</p>
+          <h2 class="display salon__title" data-fade data-fade-delay="1">
+            Begin your<br />
+            <em>commission.</em>
+          </h2>
+          <p class="prose salon__intro" data-fade data-fade-delay="2">
+            Every piece is undertaken in limited numbers each season. Share your
+            occasion and timeline to request a private consultation with the house.
+          </p>
+
+          <form class="salon__form" id="salonForm" data-fade data-fade-delay="2">
+            <div class="salon__row">
+              <div class="field">
+                <label class="field__label" for="clientName">Name</label>
+                <input
+                  class="field__input"
+                  id="clientName"
+                  name="name"
+                  type="text"
+                  placeholder="Your full name"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="occasionSelect">Occasion</label>
+                <select class="field__input field__select" id="occasionSelect" name="occasion">
+                  <option value="Bridal Couture">Bridal Couture</option>
+                  <option value="Igbo Traditional Ceremony">Igbo Traditional Ceremony</option>
+                  <option value="Reception / Second Look">Reception &amp; After-Party</option>
+                  <option value="Family & Guest Commission">Mother of the Bride / Family</option>
+                  <option value="Private Evening Couture">Evening &amp; Milestone Gala</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="salon__row">
+              <div class="field">
+                <label class="field__label" for="eventDate">Date &amp; Location</label>
+                <input
+                  class="field__input"
+                  id="eventDate"
+                  name="dateCity"
+                  type="text"
+                  placeholder="e.g. October 2026, London / New York"
+                  required
+                />
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="contactInfo">Private Contact</label>
+                <input
+                  class="field__input"
+                  id="contactInfo"
+                  name="contact"
+                  type="text"
+                  placeholder="Email or WhatsApp"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="clientNotes">Your Vision</label>
+              <textarea
+                class="field__input"
+                id="clientNotes"
+                name="notes"
+                placeholder="Silhouette, mood, colour story, or heritage details..."
+              ></textarea>
+            </div>
+
+            <div class="salon__actions">
+              <button type="submit" class="salon__submit">Request Consultation</button>
+              <p class="salon__direct">
+                Direct via Instagram &mdash;
+                <a
+                  href="https://www.instagram.com/altae_official/?hl=en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  @altae_official
+                </a>
+              </p>
+            </div>
+
+            <div class="salon__brief" id="salonBrief" aria-live="polite">
+              <p class="kicker">Consultation Brief Prepared</p>
+              <p class="salon__brief-text" id="briefText"></p>
+              <div class="salon__brief-actions">
+                <button type="button" class="whisper-link" id="copyBtn">Copy Brief</button>
+                <a
+                  href="https://www.instagram.com/altae_official/?hl=en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="whisper-link"
+                >
+                  Message @altae_official &rarr;
+                </a>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Minimal Colophon -->
+    <footer class="colophon">
+      <div class="wrap colophon__inner">
+        <span class="colophon__word">altaé</span>
+        <span>Haute Couture &middot; Crafted for the World</span>
+        <div class="colophon__links">
+          <button type="button" id="openNewsletterBtn">The Private List</button>
+          <a
+            href="https://www.instagram.com/altae_official/?hl=en"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            @altae_official
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Fullscreen Cinema Theater Modal -->
+    <div
+      class="modal"
+      id="cinemaModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Altaé Campaign Film"
+      aria-hidden="true"
+    >
+      <button type="button" class="modal__close" id="closeCinema">Close</button>
+      <div class="modal__cinema">
+        <video
+          id="modalFilm"
+          src="./IMG_9078.MP4"
+          controls
+          playsinline
+          preload="none"
+        ></video>
+      </div>
+    </div>
+
+    <!-- Silent Dark-Room Full-Dress Plate Inspection Modal -->
+    <div
+      class="modal"
+      id="inspectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Full Couture Look"
+      aria-hidden="true"
+    >
+      <button type="button" class="modal__close" id="closeInspect">Close</button>
+      <img class="modal__plate-img" id="inspectImg" src="" alt="" />
+      <p class="modal__plate-caption" id="inspectCaption"></p>
+    </div>
+
+    <!-- Luxurious Newsletter Subscription Popup (THE PRIVATE LIST) -->
+    <div
+      class="modal"
+      id="newsletterModal"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Subscribe to The Altaé Private List"
+      aria-hidden="true"
+    >
+      <div class="newsletter-card">
+        <button
+          type="button"
+          class="newsletter-card__close"
+          id="closeNewsletter"
+          aria-label="Close newsletter invitation"
+        >
+          Close
+        </button>
+
+        <div class="newsletter-card__media">
+          <img
+            src="./assets/brand/dress-bridal.jpg"
+            alt="Altaé Bridal Couture"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="newsletter-card__body">
+          <p class="kicker">The Private List</p>
+          <h2 class="newsletter-card__title">
+            Dispatches from<br />
+            <em>the house.</em>
+          </h2>
+          <p class="newsletter-card__copy">
+            Be first to receive new couture releases, private viewing invitations,
+            and open seasonal commission windows worldwide.
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm">
+            <input
+              type="email"
+              class="newsletter-form__input"
+              id="newsletterEmail"
+              name="email"
+              placeholder="Your email address"
+              required
+              aria-label="Your email address"
+            />
+            <button type="submit" class="newsletter-form__btn">
+              Request Access
+            </button>
+            <p class="newsletter-card__note">
+              Rare dispatches. Complete discretion.
+            </p>
+          </form>
+
+          <div class="newsletter-card__success" id="newsletterSuccess" aria-live="polite">
+            <p class="kicker">You Are on the List</p>
+            <p class="newsletter-card__copy">
+              Welcome to the House of Altaé. Follow our newest creations and
+              atelier studies on Instagram.
+            </p>
+            <a
+              href="https://www.instagram.com/altae_official/?hl=en"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="whisper-link"
+            >
+              Follow @altae_official &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./scripts/cinema.js"></script>
+  </body>
+</html>
